@@ -1,0 +1,38 @@
+body {
+    background-color: white ;
+
+}
+
+.pagina {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 0;
+    padding: 20px;
+    margin-top:47px;
+}
+
+.pagina> * {
+    flex: 1;
+    max-width: 600px;
+    min-height: 80vh;
+    padding: 40px 60px;
+    background: repeating-linear-gradient(to bottom,
+    #fff,
+    #fff 24px,
+    #cce0ff 25px);
+    border-left: 4px groove #ff4d4d;
+    border-radius: 10px;
+    position: relative;
+    box-shadow: 0 0 12px rgba(0, 0, 0, 0.3);   
+}
+
+.pagina:first-child {
+    border-radius: 12px 0 0 12px;
+}
+
+.pagina:last-child {
+    border-radius: 0 12px 12px 0;
+    border-left: none;
+}
+

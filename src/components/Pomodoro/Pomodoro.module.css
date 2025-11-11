@@ -1,0 +1,54 @@
+
+.pomodoro {
+    background: transparent;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.titulo {
+    text-align: center;
+    color: #002aff;
+    font-size: 1.5rem;
+    margin-bottom: 20px;
+    text-decoration: underline;
+}
+
+.label {
+    font-weight: bold;
+}
+
+.formTimer {
+    border: none;
+    border-bottom: 2px solid #555;
+    background: transparent;
+    outline: none;
+    font-size: 14px;
+}
+
+.buttonContainer {
+    align-self: center;
+}
+
+.controles {
+    display: flex;
+    gap: 10px;
+}
+
+.startButton, .pauseButton, .resetButton {
+    background-color: #002aff;
+    color: white;
+    border: none;
+    padding: 6px 10px;
+    margin-top: 25px;
+    border-radius: 4px;
+    cursor: pointer;
+    align-self: center;
+    
+}
+
+.timerDisplay {
+    font-size: 1.5rem;
+    margin-top: 25px;
+    text-align: center;
+}

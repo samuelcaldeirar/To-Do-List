@@ -1,0 +1,67 @@
+.todo {
+    background-color: transparent;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.titulo {
+    color: #002aff;
+    font-size: 3rem;
+    margin-bottom: 20px;
+    text-align: center;
+    text-decoration: underline;
+}
+
+.formTarefa {
+    border: none;
+    border-bottom: 2px groove #555;
+    background: transparent;
+    outline: none;
+    font-size: 14px;
+    margin-right: 10px;
+    margin-top: 32px;
+}
+
+.addButton {
+  background-color: #002aff;
+  color: white;
+  border: none;
+  padding: 5px 10px;
+  border-radius: 4px;
+  cursor: pointer;
+  text-align: center;
+}
+
+.empty {
+    color: #777;
+    line-height: 25px;
+    margin-top: 30px;
+}
+
+.listaTarefas {
+    margin-top: 30px;
+    line-height: 25px;
+    width: 100%;
+} 
+
+.listaTarefas li {
+    display: flex;
+    align-items: center;
+}
+
+.botoesAcao {
+    display: flex;
+    gap: 8px;
+    margin-left: auto;
+}
+
+.completar {
+    background: transparent;
+    border: none;
+}
+
+.apagar {
+    background: transparent;
+    border: none;
+}
